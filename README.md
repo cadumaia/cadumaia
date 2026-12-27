@@ -4,7 +4,7 @@
 
 <p align = "left"> Formado em Informática pelo IFCE.
 <br>
-Cursando ADS em Uninassau.
+Formado em ADS pela Uninassau.
 <br>
 </p>
 
