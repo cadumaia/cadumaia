@@ -10,11 +10,6 @@ Cursando ADS em Uninassau.
 
 ###
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=cadumaia&hide_title=true&hide_rank=false&show_icons=true&count_private=true&disable_animations=true&theme=react&locale=pt-br&hide_border=true" height="150" alt="stats graph"/>
-  <img src="https://streak-stats.demolab.com?user=cadumaia&locale=pt-br&mode=weekly&theme=react&hide_border=true&border_radius=5" height="150" alt="streak graph"/>
-</div>
-
 ###
 <h2> Tecnologias que utilizo no meu dia a dia: </h2>
  <div align="left">
